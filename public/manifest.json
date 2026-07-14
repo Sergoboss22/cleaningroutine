@@ -1,0 +1,20 @@
+{
+  "name": "ClearRoutine",
+  "short_name": "ClearRoutine",
+  "description": "Помощник для прохождения курса лечения кожи",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#007AFF",
+  "background_color": "#F5F5F7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle"],
+  "lang": "ru"
+}
